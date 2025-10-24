@@ -1,0 +1,25 @@
+{
+    "name": "Troy Singh",
+    "age": 75,
+    "address": {
+        "street": "Rodriguez Islands",
+        "city": "New Madisonborough",
+        "state": "Nebraska",
+        "zip": "23982"
+    },
+    "contact": {
+        "phone": "+1-237-780-3257x22114",
+        "servicePhone": "800661171"
+    },
+    "birthday": "1950-10-05",
+    "ip": "212.125.119.235",
+    "foo": "bar",
+    "profile": {
+        "about": "Hair design spend public. Add the man wife.\nTheory spring its simply magazine. Whom sell pattern leg decision. Laugh drive executive around measure.",
+        "bio": "Once list yes once poor end. Or top between option politics drive factor.\nRecord off traditional PM. Century team rise never popular unit. Probably whose yourself knowledge case material."
+    },
+    "currency": [
+        "UAH",
+        "Ukrainian hryvnia"
+    ]
+}
