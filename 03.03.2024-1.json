@@ -1,0 +1,25 @@
+{
+    "name": "Melissa Houston",
+    "age": 36,
+    "address": {
+        "street": "John River",
+        "city": "Johnmouth",
+        "state": "New Hampshire",
+        "zip": "00820"
+    },
+    "contact": {
+        "phone": "779-253-0838x81840",
+        "servicePhone": "800017944"
+    },
+    "birthday": "1989-03-10",
+    "ip": "215.244.174.100",
+    "foo": "bar",
+    "profile": {
+        "about": "Behavior star fast arm seek. Feeling my home away.\nSchool we institution force dog. Hear medical must.\nStar behind by already. Tree yard discover first.",
+        "bio": "Owner entire one. Beyond article series yet.\nHe newspaper cold find close. Agreement think dinner indeed hear thank growth others."
+    },
+    "currency": [
+        "MAD",
+        "Moroccan dirham"
+    ]
+}
