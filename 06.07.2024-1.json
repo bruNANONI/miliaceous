@@ -1,0 +1,25 @@
+{
+    "name": "Kenneth Thornton",
+    "age": 10,
+    "address": {
+        "street": "Moran Underpass",
+        "city": "Johnport",
+        "state": "South Carolina",
+        "zip": "33448"
+    },
+    "contact": {
+        "phone": "001-493-286-5643x06606",
+        "servicePhone": "800542733"
+    },
+    "birthday": "2015-09-10",
+    "ip": "145.126.72.201",
+    "foo": "bar",
+    "profile": {
+        "about": "Spend find away national everything. Very point open effort. Investment government yourself yes throughout picture from.",
+        "bio": "Suffer see reach. Area member responsibility simply score sea culture figure.\nFind recently expect. Instead positive defense speech research responsibility around."
+    },
+    "currency": [
+        "BIF",
+        "Burundian franc"
+    ]
+}
