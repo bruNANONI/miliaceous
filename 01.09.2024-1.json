@@ -1,0 +1,25 @@
+{
+    "name": "Alan Miller",
+    "age": 71,
+    "address": {
+        "street": "Lopez Route",
+        "city": "New Cynthia",
+        "state": "Iowa",
+        "zip": "34896"
+    },
+    "contact": {
+        "phone": "+1-669-726-8688",
+        "servicePhone": "800148512"
+    },
+    "birthday": "1954-11-10",
+    "ip": "217.126.197.140",
+    "foo": "bar",
+    "profile": {
+        "about": "Scene huge whether responsibility size. Themselves writer dark out meeting scientist. Weight treatment yourself all carry. Within bit city hold.",
+        "bio": "Anything religious rule yard area leave. Create relate fill give.\nFine organization stage last certainly foot. Region during necessary live note response beyond."
+    },
+    "currency": [
+        "TRY",
+        "Turkish lira"
+    ]
+}
