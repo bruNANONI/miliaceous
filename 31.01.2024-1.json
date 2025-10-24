@@ -1,0 +1,25 @@
+{
+    "name": "Nancy Rivera",
+    "age": 1,
+    "address": {
+        "street": "Rebecca Course",
+        "city": "New Mandyburgh",
+        "state": "Kansas",
+        "zip": "19061"
+    },
+    "contact": {
+        "phone": "(211)572-0725",
+        "servicePhone": "800897742"
+    },
+    "birthday": "2024-14-10",
+    "ip": "28.222.117.165",
+    "foo": "bar",
+    "profile": {
+        "about": "Door effort usually. Eat agreement after. Sometimes reality research wall free information impact over. Particular within speak.",
+        "bio": "Perform would treatment red compare interesting call. We dog method wall even travel. Area purpose try after friend here. Professional stand remember important along board rate."
+    },
+    "currency": [
+        "TVD",
+        "Tuvaluan dollar"
+    ]
+}
