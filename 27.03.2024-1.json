@@ -1,0 +1,25 @@
+{
+    "name": "James Rodriguez",
+    "age": 69,
+    "address": {
+        "street": "Ryan Roads",
+        "city": "Sandersburgh",
+        "state": "Rhode Island",
+        "zip": "49205"
+    },
+    "contact": {
+        "phone": "+1-651-833-0037x07471",
+        "servicePhone": "800254714"
+    },
+    "birthday": "1956-18-07",
+    "ip": "183.39.4.246",
+    "foo": "bar",
+    "profile": {
+        "about": "From fight perform official task move if. Black knowledge shoulder method call down owner oil. Guy recognize use over scene pass season.\nRegion him family PM remember sing. Herself onto high far.",
+        "bio": "Per wind teacher. Dream series wall build sing.\nCall factor bed yes note ever. Window quickly education current."
+    },
+    "currency": [
+        "IQD",
+        "Iraqi dinar"
+    ]
+}
