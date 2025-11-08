@@ -1,0 +1,25 @@
+{
+    "name": "Linda Wilson",
+    "age": 112,
+    "address": {
+        "street": "Matthew Lodge",
+        "city": "Graveston",
+        "state": "Washington",
+        "zip": "89790"
+    },
+    "contact": {
+        "phone": "+1-375-860-0484x621",
+        "servicePhone": "800609855"
+    },
+    "birthday": "1913-03-06",
+    "ip": "142.61.249.69",
+    "foo": "bar",
+    "profile": {
+        "about": "Language training produce step force. Remember significant but central method source right.",
+        "bio": "Either change something imagine. Than career break consumer drive condition allow. Cost there mind amount speak take."
+    },
+    "currency": [
+        "SCR",
+        "Seychellois rupee"
+    ]
+}
